@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS FUNCTIONS</title>
+    <script>
+        // function declaration
+        function add(a, b) {
+            return a + b;
+        }
+
+        // function expression
+        const multiply = function (a, b) {
+            return a * b;
+        };
+
+        // arrow function
+        const subtract = (a, b) => a - b;
+
+        // division function
+        function divide(a, b) {
+            if (b === 0) {
+                return "Cannot divide by zero";
+            }
+            return a / b;
+        }
+
+        // factorial function
+        function factorial(n) {
+            let fact = 1;
+            for (let i = 1; i <= n; i++) {
+                fact *= i;
+            }
+            return fact;
+        }
+
+        function getNumbers() {
+            let num1 = Number(document.getElementById("num1").value);
+            let num2 = Number(document.getElementById("num2").value);
+            return { num1, num2 };
+        }
+
+        function doAdd() {
+            let { num1, num2 } = getNumbers();
+            alert("Addition: " + add(num1, num2));
+        }
+
+        function doSubtract() {
+            let { num1, num2 } = getNumbers();
+            alert("Subtraction: " + subtract(num1, num2));
+        }
+
+        function doMultiply() {
+            let { num1, num2 } = getNumbers();
+            alert("Multiplication: " + multiply(num1, num2));
+        }
+
+        function doDivision() {
+            let { num1, num2 } = getNumbers();
+            alert("Division: " + divide(num1, num2));
+        }
+
+        function doFactorial() {
+            let num1 = Number(document.getElementById("num1").value);
+            if (num1 < 0 || isNaN(num1)) {
+                alert("Please enter a valid positive number for factorial");
+            } else {
+                alert("Factorial of " + num1 + " is: " + factorial(num1));
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <h2>JavaScript Functions</h2>
+
+    <label>Enter Number 1:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Enter Number 2:</label>
+    <input type="number" id="num2"><br><br>
+
+    <button onclick="doAdd()">Add</button>
+    <button onclick="doSubtract()">Subtract</button>
+    <button onclick="doMultiply()">Multiply</button>
+    <button onclick="doDivision()">Division</button>
+    <button onclick="doFactorial()">Factorial (Number 1)</button>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <html>
+    <head>
+        <title>JS FUNCTIONS</title>
+        <script>
+            //Function Declaration
+            function add(a, b)
+            {
+                return a+ b;
+            }
+            //Function Expression (Function Definition)
+const multiply = function(a,b){
+    return a * b;
+};
+//Arrow Function
+const subtract =(a,b) =>a-b;
+        console.log(add(10,5));
+        console.log(multiply(10,5));
+        console.log(subtract(10,5));
+        </script>
+    </head>
+    <body>
+        <h2>JavaScript Functions</h2>
+
+    <label>Enter Number 1:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Enter Number 2:</label>
+    <input type="number" id="num2"><br><br>
+
+    <button onclick="doAdd()">Add</button>
+    <button onclick="doSubtract()">Subtract</button>
+    <button onclick="doMultiply()">Multiply</button>
+    <button onclick="doFactorial()">Factorial (Number 1)</button>
+        </body>
+</html>
+
+
+
+
+
+
+ -->
